@@ -1,7 +1,7 @@
 {
 	"url":"https://i.odomera.com/registry.json", 
 	"file_name":"odomera.registry.json", 
-	"description":"BIBLIAS CATÓLICAS o Completas (con deuterocanónicos) \nContenido: Biblias, Referencias Cruzadas, Fuentes, Temas \nActualizado: 07/Jun/2024",
+	"description":"BIBLIAS CATÓLICAS o Completas (con deuterocanónicos) \nContenido: Biblias, Referencias Cruzadas, Fuentes, Temas \nActualizado: 26/Dic/2026",
 	"modules":[
 		{
 			"download_url":"https://app.box.com/index.php?rm=box_download_shared_file&shared_name=z0arn0rtkh1u53p6t03gjf95bzklida4&file_id=f_1550838244581",
@@ -114,6 +114,14 @@
 			"description":"Biblia del Peregrino, 1993 (con deuterocanónicos). De Luis Alonso Shöckel",
 			"update_date":"2023-01-16",
 			"update_info":"(2023-01-16) Publicado \n(2023-01-11) Creado a partir de un módulo de e-Sword"
+		},
+		{
+			"download_url":"https://app.box.com/index.php?rm=box_download_shared_file&shared_name=bfbhd6a9n7dxdxr9affy9ue85jan1yqu&file_id=f_2680998764435",
+			"file_name":"BNP.zip",
+			"language_code":"es",
+			"description":"La Bilbia de Nuestro pueblo (con deuterocanónicos). De Luis Alonso Shöckel",
+			"update_date":"2026-12-26",
+			"update_info":"(2026-12-26) Publicado \n(2026-12-15) Creado a partir de un módulo de e-Sword"
 		},
 		{
 			"download_url":"https://app.box.com/index.php?rm=box_download_shared_file&shared_name=mfi84xsegkhdk0ztocyef4dues0mfhr4&file_id=f_1131373476441",
